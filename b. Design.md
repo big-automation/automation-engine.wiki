@@ -8,8 +8,8 @@ The following technologies (libraries) are used to build the ATE features.
 * Test case bean creation error handling, TBD
 * Screenshot on failed test case in report, Probalematic2
 * ATE itself's unit testing, TestNG, google Mock
-* Plugin feature, plugin of new data type (sys config data), elementfinder and action - https://code.google.com/p/jspf/
-* Test case retry feature, TestNG
+* Plugin feature, plugin of new data type (sys config data), elementfinder and action - https://code.google.com/p/jspf/, TBD
+* Test case retry feature, TestNG, TBD
 * I18N, constant and properties, ate.constant package
 * Test data management, Spring JPA, HSQLDB file database. Hibernate table mapping, UnitDB (for data initialization).
 * Smart element finder, TBD
