@@ -14,3 +14,4 @@ The following technologies (libraries) are used to build the ATE features.
 * Test data management, Spring JPA, HSQLDB file database. Hibernate table mapping, UnitDB (for data initialization).
 * Smart element finder, TBD
 * Loop handling, TBD
+* Assertion, TestNG
