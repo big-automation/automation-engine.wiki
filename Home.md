@@ -1,3 +1,3 @@
-### Welcome to the automation-test-engine (ATE) wiki!
+### Welcome to automation-test-engine (ATE) wiki!
 
 Here is the entrance for ATE developers
