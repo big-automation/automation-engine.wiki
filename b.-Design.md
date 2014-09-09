@@ -1,5 +1,6 @@
 The following technologies (libraries) are used to build the ATE features.
 
+* Web Browser interfacing, Selenium
 * Exception and Error handling, Probalematic2 and Spring AOP programming
 * Low level Logging, Log4j/Logback, Spring AOP programming
 * Test Suite and Tests Management, TestNG
