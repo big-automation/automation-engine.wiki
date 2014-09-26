@@ -1,2 +1,2 @@
 Please refer to this page for the development environment setup instructions and Q&A
-<a href="https://github.com/bigtester/automation-test-engine/blob/master/AutomationTestEngine/README.developer" target=_blank>https://github.com/bigtester/automation-test-engine/blob/master/AutomationTestEngine/README.developer</a>
+<a href="https://github.com/bigtester/automation-test-engine/blob/master/AutomationTestEngine/README.developer" target="_blank">https://github.com/bigtester/automation-test-engine/blob/master/AutomationTestEngine/README.developer</a>
