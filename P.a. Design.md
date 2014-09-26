@@ -6,7 +6,7 @@ The following technologies (libraries) are used to build the ATE features.
 * Test Suite and Tests Management, TestNG
 * Test Reporting, TestNG xml report and Jenkins testNG plugin, ITestResult Hacking
 * Test case bean creation error handling, TBD
-* Screenshot on failed test case in report, Probalematic2
+* Screenshot on failed test case in report, Probalematic2 (Not done yet.)
 * ATE itself's unit testing, TestNG, google Mock
 * Plugin feature, plugin of new data type (sys config data), elementfinder and action - https://code.google.com/p/jspf/, TBD
 * Test case retry feature, TestNG, TBD
