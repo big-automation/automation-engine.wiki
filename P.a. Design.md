@@ -14,6 +14,8 @@ The following technologies (libraries) are used to build the ATE features.
 * Test data management, Spring JPA, HSQLDB file database. Hibernate table mapping, UnitDB (for data initialization).<br/>
     1. Test Input Data is in db table ElementInputData <br/>
     2. Test Expected Result Data is in db table StepExpectedResult <br/>
+    3. Test Execution Result is stored in TestNG object ITestResult and further printed in testNG xml report
+    4. pageckage org.bigtester.ate.model.asserter has all the asserter classes will be used by test case to create test result
 * Smart element finder, TBD
 * Loop handling, TBD
 * Assertion, TestNG assert, TBD
