@@ -12,8 +12,8 @@ The following technologies (libraries) are used to build the ATE features.
 * Test case retry feature, TestNG, TBD
 * I18N, constant and properties, ate.constant package
 * Test data management, Spring JPA, HSQLDB file database. Hibernate table mapping, UnitDB (for data initialization).<br/>
-    Test Input Data is in db table ElementInputData <br/>
-    Test Expected Result Data is in db table StepExpectedResult <br/>
+    1. Test Input Data is in db table ElementInputData <br/>
+    2. Test Expected Result Data is in db table StepExpectedResult <br/>
 * Smart element finder, TBD
 * Loop handling, TBD
 * Assertion, TestNG assert, TBD
