@@ -1,1 +1,0 @@
-This page gives a Quick Start manual for users
