@@ -3,6 +3,8 @@ ATE is developed in Java language which supports multi platforms of scripting an
 ### Setup User Scripting Environment
 1. Windows 7 scripting environment
 
+   Refer to [[U.a Setup Windows 7 Scripting Environment]]
+
 2. Ubuntu 14.04 scripting environment
 
    Refer to [[U.a Setup Ubuntu 14.04 Scripting Environment]]
