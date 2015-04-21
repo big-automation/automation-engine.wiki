@@ -1,4 +1,4 @@
-## ATE high level feature list (Alpha1)
+## ATE major feature list (Alpha1)
 1. Test project management
   1. Thinking time
 2. Test suite management
