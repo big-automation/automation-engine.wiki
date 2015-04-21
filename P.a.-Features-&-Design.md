@@ -1,6 +1,6 @@
 ## ATE high level feature list (Alpha1)
 1. Test project management
-..1. Thinking time
+  1. Thinking time
 2. Test suite management
 1. Test case dependency
 3. Test case management
