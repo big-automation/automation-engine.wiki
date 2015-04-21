@@ -14,7 +14,7 @@ ATE can be run in two execution environment, either Standalone Java execution en
   1. On Windows
   2. On Linux
 
-
+### A simple script example
 
 
 
