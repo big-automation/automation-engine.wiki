@@ -1,9 +1,17 @@
 ## This page gives a Quick Start manual for users.
 
-### Setup User Environment
+### Setup User Scripting Environment
+
+### Setup Script Execution Environment
 ATE can be run in two execution environment, either Standalone Java execution env. or Maven execution env. which could be easily integrated with CI system, for example Jenkins. 
 
-1. Setup User Environment for Standalone execution mode
+1. Setup standalone execution environment
+  1. On Windows
+  2. On Linux
+
+2. Setup execution in Maven and Integrated with Jenkins.
+  1. On Windows
+  2. On Linux
 
 
 
