@@ -2,7 +2,7 @@ Before going through the following steps, please make sure that you know your Ub
 
 1. Follow this link [Install Java 7 on Ubuntu 14.04](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
 
-2. Execute command 'java -version'
+2. Execute command 'java -version' to check if the system has been set default java to the newly installed Java 7, if not, please run this command 'sudo update-java-alternatives -s java-7-oracle' to choose the right version.
 
 2. Download STS 3.6.x RELEASE from [Download STS release (Eclipse executable included)](http://dist.springsource.com/release/STS/3.6.4.RELEASE/dist/e4.4/spring-tool-suite-3.6.4.RELEASE-e4.4.2-linux-gtk-x86_64.tar.gz)
 
