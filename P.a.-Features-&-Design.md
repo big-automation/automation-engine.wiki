@@ -1,22 +1,41 @@
 ## ATE high level feature list (Alpha1)
-1. Multi browser on test case level
+1. Test project management
+..1. Thinking time
+2. Test suite management
+1. Test case dependency
+3. Test case management
+1. Browser type supported: Firefox, Chrome, IE, Safari, Opera, HtmlUnit on Windows and Linux
+4. Test reporting
+1. TestNG compatible xml report
+5. Test logging
+1. System level log
+2. Application level log
+3. Logback compatible 
+6. Test step management
+1. Regular element step
+2. Step set service (Alpha2)
+3. Case type service
+4. Repeat step
+5. Optional step (Conditional Step)
+7. Step execution
+1. Browser profile
 2. Multi windows handling
-3. Multi frame handling, Frame is automatically handled. No User intervention needed for multi frame handling.
-4. Selenium 8 element find methods and 2 window find methods.
-5. 6 element actions and 2 window actions
-6. Test project management
-7. Test suite management
-3) Test Data
-4) Test Report
-5) Test Log
-6) Test Cases
-7) Test Steps 
-8) Test Configuration and tear down
-9) Test Services (Test Step Sets)
-10) Conditional Steps/Services 
-11) Loop-able Steps/Services
-12) Exception Handling
-13) Assertion
+3. Automatic multi frames handling
+4. 9 element find methods and 2 window find methods. Open interface to extend test object find method
+5. 7 element actions and 2 window actions. Open interface to extend test object action 
+8. Test data management
+1. Expected result
+2. User input data
+3. On-the-fly data, for example, repeatStep iteration index
+9. Result Comparison
+1. Element existance validation
+2. Page property validation
+10. ATE Exceptions
+1. TestDataException
+2. PageValidationException
+3. StepExecutionException
+11. Test Configuration and tear down (Alpha2)
+12. Mobile app support (Alpha2)
 
 ***
 
