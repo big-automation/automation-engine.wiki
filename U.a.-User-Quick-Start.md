@@ -1,7 +1,7 @@
 ### Setup User Scripting Environment
-1. Windows script environment
+1. Windows scripting environment
 
-2. Linux script environment
+2. Linux scripting environment
 
 ### Setup Script Execution Environment
 ATE can be run in two execution environment, either Standalone Java execution env. or Maven execution env. which could be easily integrated with CI system, for example Jenkins. 
