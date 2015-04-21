@@ -2,8 +2,17 @@ Before going through the following steps, please make sure that you know your Ub
 
 1. Follow this link [Install Java 7 on Ubuntu 14.04](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
 
+2. Execute command 'java -version'
+
 2. Download STS 3.6.x RELEASE from [Download STS release (Eclipse executable included)](http://dist.springsource.com/release/STS/3.6.4.RELEASE/dist/e4.4/spring-tool-suite-3.6.4.RELEASE-e4.4.2-linux-gtk-x86_64.tar.gz)
 
 3. Extract the downloaded STS. By default, browser will download this file into ~/Downloads folder. Command to extract the downloaded file is 'tar -xvf spring-tool-suite-3.6.4.RELEASE-e4.4.2-linux-gtk-x86_64.tar.gz' for the downloaded file in this intruction.
 
-4. 
+4. Start STS by run command './STS' under the folder of extracted STS
+
+4. Download the startup sample project from [ATE Startup Sample Project](http://bigtester.com)
+
+5. Extract the downloaded startup project
+
+6. In STS, click 'File->Import->Existing Maven Projects->Browse->ROOT FOLDER OF THE EXTRACTED STARTUP PROJECT->Finish'. Don't know what's Maven? Forget about it for now.
+
