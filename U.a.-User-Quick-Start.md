@@ -1,4 +1,11 @@
-This page gives a Quick Start manual for users.
+## This page gives a Quick Start manual for users.
+
+### Setup User Environment
+ATE can be run in two execution environment, either Standalone Java execution env. or Maven execution env. which could be easily integrated with CI system, for example Jenkins. 
+
+1. Setup User Environment for Standalone execution mode
+
+
 
 Note1: Under Windows, Jenkins job has to be started in command line in order to let the browsers run correctly in graphic mode.
 
