@@ -14,8 +14,10 @@ ATE can be run in two execution environment, either Standalone Java execution en
   1. On Windows
   2. On Linux
 
-### A simple script example
-
+### Script examples
+1. First simple example
+2. Repeat test steps example
+3. User input data example
 
 
 
