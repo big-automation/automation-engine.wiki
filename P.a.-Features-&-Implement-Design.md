@@ -41,18 +41,17 @@
 
 ## The following technologies (libraries) are used to build the ATE features.
 
-* Web Browser interfacing, Selenium
-* Exception and Error handling, Probalematic2 and Spring AOP programming
-* Low level Logging, Log4j/Logback, Spring AOP programming
-* Test Suite and Tests Management, TestNG
-* Test Reporting, TestNG xml report and Jenkins testNG plugin, ITestResult Hacking
-* Test case bean creation error handling, TBD
-* Screenshot on failed test case in report, Probalematic2 (Not done yet.)
-* ATE itself's unit testing, TestNG, google Mock
-* Plugin feature, plugin of new data type (sys config data), elementfinder and action - https://code.google.com/p/jspf/, TBD
-* Test case retry feature, TestNG, TBD
-* I18N, constant and properties, ate.constant package
-* Test data management, Spring JPA, HSQLDB file database. Hibernate table mapping, UnitDB (for data initialization).<br/>
+* Web browser driver, Selenium 2.0 (WebDriver)
+* Mobile app driver, Appium
+* Probalematic2 
+* Spring AOP programming
+* Log4j/Logback
+* TestNG
+* Jenkins testNG plugin
+* Spring JPA & Hibernate
+* Spring Extensible XML authoring
+* HSQLDB file database. 
+* UnitDB (for data initialization).<br/>
     1. Test Input Data is in db table ElementInputData <br/>
     2. Test Expected Result Data is in db table StepExpectedResult <br/>
     3. Test Execution Result is stored in TestNG object ITestResult and further printed in testNG xml report
