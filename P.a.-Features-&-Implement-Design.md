@@ -52,10 +52,4 @@
 * Spring Extensible XML authoring
 * HSQLDB file database. 
 * UnitDB (for data initialization).<br/>
-    1. Test Input Data is in db table ElementInputData <br/>
-    2. Test Expected Result Data is in db table StepExpectedResult <br/>
-    3. Test Execution Result is stored in TestNG object ITestResult and further printed in testNG xml report
-    4. pageckage org.bigtester.ate.model.asserter has all the asserter classes will be used by test step to create test result
-* Smart element finder, TBD
-* Loop handling, TBD
-* Assertion, TestNG assert, TBD
+* Smart element finder (AI), TBD
