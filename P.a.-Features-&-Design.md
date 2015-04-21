@@ -4,6 +4,19 @@
 3. Multi frame handling, Frame is automatically handled. No User intervention needed for multi frame handling.
 4. Selenium 8 element find methods and 2 window find methods.
 5. 6 element actions and 2 window actions
+6. Test project management
+7. Test suite management
+3) Test Data
+4) Test Report
+5) Test Log
+6) Test Cases
+7) Test Steps 
+8) Test Configuration and tear down
+9) Test Services (Test Step Sets)
+10) Conditional Steps/Services 
+11) Loop-able Steps/Services
+12) Exception Handling
+13) Assertion
 
 ***
 
