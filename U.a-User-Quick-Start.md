@@ -1,4 +1,4 @@
-ATE is developed in Java language which supports multi platforms of scripting and execution. This page gives information about how to setup user environment on Windows and Linux (Ubuntu). For the other OS platforms, please follow the similar steps to construct. 
+ATE is developed in Java language which supports multi platforms of scripting and execution. This page gives information about how to setup user environment on Windows or Linux (Ubuntu). For the other OS platforms, please follow the similar steps to construct. 
 
 ### Setup User Scripting Environment
 1. Windows 7 scripting environment
