@@ -7,7 +7,7 @@ ATE is developed in Java language which supports multi platforms of scripting an
 
 2. Ubuntu 14.04 scripting environment
 
-   Refer to [[U.a Setup Ubuntu 14.04 Scripting Environment]]
+   Refer to [[U.a Setup Ubuntu 14.04 ATE Scripting Environment]]
 
 ### Setup Script Execution Environment
 ATE can be run in two execution environment, either Standalone Java execution env. or Maven execution env. which could be easily integrated with CI system, for example Jenkins. 
