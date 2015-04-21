@@ -60,3 +60,5 @@
 * PMD coding inspection
 * XStream
 * Spring general features
+* Eclipse jdt null point error handling
+* Java code parser
