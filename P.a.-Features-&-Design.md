@@ -1,8 +1,8 @@
-Feature List
+# ATE High Level Feature List
 
 ***
 
-The following technologies (libraries) are used to build the ATE features.
+# The following technologies (libraries) are used to build the ATE features.
 
 * Web Browser interfacing, Selenium
 * Exception and Error handling, Probalematic2 and Spring AOP programming
