@@ -1,8 +1,9 @@
 ## ATE high level feature list
 1. Multi browser on test case level
 2. Multi windows handling
-3. Multi frame handling
-4. Selenium 8 element find method and 2 window find method. Frame is automatically handled. No User intervention needed for multi frame handling.
+3. Multi frame handling, Frame is automatically handled. No User intervention needed for multi frame handling.
+4. Selenium 8 element find methods and 2 window find methods.
+5. 6 element actions and 2 window actions
 
 ***
 
