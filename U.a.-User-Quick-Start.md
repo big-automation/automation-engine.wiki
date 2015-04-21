@@ -1,5 +1,3 @@
-## This page gives a Quick Start manual for users.
-
 ### Setup User Scripting Environment
 
 ### Setup Script Execution Environment
