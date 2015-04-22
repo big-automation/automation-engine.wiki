@@ -1,19 +1,19 @@
 Before going through the following steps, please make sure that you know your Ubuntu's arch is 32bits or 64bits system, by executing the command 'uname -a' in terminal
 
-    Follow this link Install Java 7 on Windows, to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
+   ** Follow this link Install Java 7 on Windows, to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)**
 
-    Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please run this command 'sudo update-java-alternatives -s java-7-oracle' to choose the right version.
+    **Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please run this command 'sudo update-java-alternatives -s java-7-oracle' to choose the right version.**
 
-    Download STS 3.6.x RELEASE from Download STS release (Eclipse executable included)
+    **Download STS 3.6.x RELEASE from Download STS release (Eclipse executable included)**
 
-    Extract the downloaded STS. By default, browser will download this file into ~/Downloads folder. Command to extract the downloaded file is 'tar -xvf spring-tool-suite-3.6.4.RELEASE-e4.4.2-linux-gtk-x86_64.tar.gz' for the downloaded file in this intruction.
+    **Extract the downloaded STS. By default, browser will download this file into ~/Downloads folder. Command to extract the downloaded file is 'tar -xvf spring-tool-suite-3.6.4.RELEASE-e4.4.2-linux-gtk-x86_64.tar.gz' for the downloaded file in this intruction.**
 
-    Start STS by run command './STS' under the folder of extracted STS
+    **Start STS by run command './STS' under the folder of extracted STS**
 
-    Download the startup sample project from ATE Startup Sample Project
+    **Download the startup sample project from ATE Startup Sample Project**
 
-    Extract the downloaded startup project
+    **Extract the downloaded startup project**
 
-    In STS, click 'File->Import->Existing Maven Projects->Browse->ROOT FOLDER OF THE EXTRACTED STARTUP PROJECT->Finish'. Don't know what's Maven? Forget about it for now.
+    **In STS, click 'File->Import->Existing Maven Projects->Browse->ROOT FOLDER OF THE EXTRACTED STARTUP PROJECT->Finish'. Don't know what's Maven? Forget about it for now.**
 
-    After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the Firefox browser open and bigtester.com homepage appears, it a proof of success setup of user scripting environment.
+    **After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the Firefox browser open and bigtester.com homepage appears, it a proof of success setup of user scripting environment.**
