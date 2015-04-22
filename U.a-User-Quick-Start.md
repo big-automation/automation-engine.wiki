@@ -14,7 +14,9 @@ ATE can be run in two execution environment, either Standalone Java execution en
 
 1. Setup standalone execution environment
   1. On Windows 7
+     Refer to [[U.a Setup Windows 7 Standalone execution Environment]]
   2. On Ubuntu 14.04
+     Refer to [[U.a Setup Ubuntu 14.04 Standalone execution Environment]]
 
 2. Setup execution in Maven and Integrated with Jenkins.
   1. On Windows 7
