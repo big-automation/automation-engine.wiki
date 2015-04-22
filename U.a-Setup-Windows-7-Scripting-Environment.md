@@ -14,7 +14,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 3.Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
 
-4.Download STS 3.6.x RELEASE from [Download STS release (Eclipse executable included)](http://spring.io/tools/sts/all)
+4.Download STS 3.6.x RELEASE from [Download STS release (Eclipse executable included)](http://spring.io/tools/sts/all),select the version according to your system.
 
 5.Extract the downloaded STS. By default, browser will download this file into ~/Downloads folder. 
 
