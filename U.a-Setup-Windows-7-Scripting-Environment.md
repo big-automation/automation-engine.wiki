@@ -1,14 +1,14 @@
-Before going through the following steps, please make sure that you know your Ubuntu's arch is 32bits or 64bits system, by executing the command 'uname -a' in terminal
+Before going through the following steps, please make sure that you know your Windows is 32bits or 64bits system, by check the information in properties of my computer
 
-1. Follow this link [Install Java 7 on Ubuntu 14.04](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
+1. Follow this link [Install Java 7 on Ubuntu 14.04](http://docs.oracle.com/javase/7/docs/webnotes/install/windows/jdk-installation-windows.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
 
-2. Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please run this command 'sudo update-java-alternatives -s java-7-oracle' to choose the right version.
+2. Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
 
-3. Download STS 3.6.x RELEASE from [Download STS release (Eclipse executable included)](http://dist.springsource.com/release/STS/3.6.4.RELEASE/dist/e4.4/spring-tool-suite-3.6.4.RELEASE-e4.4.2-linux-gtk-x86_64.tar.gz)
+3. Download STS 3.6.x RELEASE from [Download STS release (Eclipse executable included)](http://spring.io/tools/sts/all)
 
-4. Extract the downloaded STS. By default, browser will download this file into ~/Downloads folder. Command to extract the downloaded file is 'tar -xvf spring-tool-suite-3.6.4.RELEASE-e4.4.2-linux-gtk-x86_64.tar.gz' for the downloaded file in this intruction.
+4. Extract the downloaded STS. By default, browser will download this file into ~/Downloads folder. 
 
-5. Start STS by run command './STS' under the folder of extracted STS
+5. Start STS under the folder of extracted STS
 
 6. Download the startup sample project from [ATE Startup Sample Project](http://bigtester.com)
 
