@@ -14,7 +14,7 @@ Before going through the following steps, please make sure that you know your Wi
   
   3. Then find the system variables PATH, select it and click [Edit], and then move the cursor to the top of the variable value, add [%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin;] Click OK to save.
   
-  4. Add another system variable CLASSPATH, the variable value [;.%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar]
+  4. Add another system variable CLASSPATH, the variable value [.;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar]
 
 3. Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
 
