@@ -20,7 +20,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 6. Start STS under the folder of extracted STS
 
-7. Download the ateTemplate sample project from [ateTemplate Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate.zip?raw=true)
+7. Download the ateTemplate sample project from [ateTemplate Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_IE.zip?raw=true)
 
 8. Extract the downloaded ateTemplate project
 
