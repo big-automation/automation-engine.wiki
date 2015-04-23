@@ -16,4 +16,7 @@ Before going through the following steps, please make sure that you know your Ub
 
 8. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->ROOT FOLDER OF THE EXTRACTED STARTUP PROJECT->Finish'. Don't know what's Maven? Forget about it for now.
 
-9. After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the Firefox browser open and bigtester.com homepage appears, it a proof of success setup of user scripting environment.
+9. After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the Firefox browser open and bigtester.com homepage appears, it a proof of success setup of user scripting environment. BEFORE going though this step 9, please take a look at the following notes,
+  1. On the first time execution, maven is trying to re-sync all the library from the Internet. It take long time to finish. To shorten this process, a pre-compiled and zipped maven ate library, .m2.zip, could be downloaded from this link http://bigtester.com
+  2. After downloaded the .m2.zip file, place it under folder ~/.m2, Maven will automatically pick up those libraries from local disk instead of downloading them.
+  3. This could shorten the Maven sync-up process to less than 10 minutes.
