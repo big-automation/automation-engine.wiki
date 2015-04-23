@@ -22,7 +22,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 5. Extract the downloaded STS. By default, browser will download this file into Downloads folder. 
 
-6. Start STS under the folder of extracted STS
+6. Start STS under the folder of extracted STS(for example sts-bundle\sts-3.6.4.RELEASE) 
 
 7. Download the ateTemplate sample project from [ateTemplate Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_IE.zip?raw=true)
 
