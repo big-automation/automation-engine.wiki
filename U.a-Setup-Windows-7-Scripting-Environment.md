@@ -4,7 +4,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 2.Set Java environment variable as follows:
 
-2.1.Click on the [computer], select [Properties], [senior environmental settings], in the bottom of the pop-up window [Advanced] tab, click [Environment variables].
+2.1.Click on the [computer], select [Properties], [Advanced environmental settings], in the bottom of the pop-up window [Advanced] tab, click [Environment variables].
 
 2.2.In the window [Environment Variables], click [System variables], click on [New], set the variable name as  JAVA_HOME, variable value as Java installation path, for example D:\Program Files\Java\jdk1.7.0_76. Afert click OK, this will add the environment variable JAVA_HOME.
 
@@ -24,7 +24,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 8.Extract the downloaded ateTemplate project
 
-9.In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->ROOT FOLDER OF THE EXTRACTED STARTUP PROJECT->Finish'. Don't know what's Maven? Forget about it for now.
+9.In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->ROOT FOLDER OF THE EXTRACTED ateTemplate PROJECT->Finish'. Don't know what's Maven? Forget about it for now.
 
 10.In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose YOUR_JAVA_INSTALLATION_FOLDER\jdk1.7.0_UPDATE_NUMBER\jre
 
