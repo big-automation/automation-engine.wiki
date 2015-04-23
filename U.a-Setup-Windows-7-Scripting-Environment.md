@@ -3,9 +3,13 @@ Before going through the following steps, please make sure that you know your Wi
 1.Follow this link [Install Java 7 on Windows](http://docs.oracle.com/javase/7/docs/webnotes/install/windows/jdk-installation-windows.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
 
 2.Set Java environment variable as follows:
+  
   1.Click on the [computer], select [Properties], [Advanced environmental settings], in the bottom of the pop-up window [Advanced] tab, click [Environment variables].
+  
   2.In the window [Environment Variables], click [System variables], click on [New], set the variable name as  JAVA_HOME, variable value as Java installation path, for example D:\Program Files\Java\jdk1.7.0_76. Afert click OK, this will add the environment variable JAVA_HOME.
+  
   3.Then find the system variables PATH, select it and click [Edit], and then move the cursor to the top of the variable value, add [%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin;] Click OK to save.
+  
   4.Add another system variable CLASSPATH, the variable value [;.%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar]
 
 3.Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
