@@ -16,7 +16,7 @@ Before going through the following steps, please make sure that you know your Wi
   
   4. Add another system variable CLASSPATH, the variable value [.;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar]
 
-3. Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
+3. Execute command 'java -version' and 'javac -version' in command line window to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
 
 4. Download STS 3.6.x RELEASE from [Download STS release (Eclipse executable included)](http://spring.io/tools/sts/all),select the version according to your system.
 
