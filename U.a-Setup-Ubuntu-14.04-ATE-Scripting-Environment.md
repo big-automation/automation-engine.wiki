@@ -10,7 +10,7 @@ Before going through the following steps, please make sure that you know your Ub
 
 5. Start STS by run command './STS' under the folder of extracted STS
 
-7. Download the ateTemplate sample project from [ateTemplate Sample Project](http://bigtester.com)
+7. Download the ateTemplate sample project from [ateTemplate Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Firefox.zip?raw=true)
 
 8. Extract the downloaded ateTemplate project
 
