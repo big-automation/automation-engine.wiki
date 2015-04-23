@@ -16,7 +16,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 4. Download STS 3.6.x RELEASE from [Download STS release (Eclipse executable included)](http://spring.io/tools/sts/all),select the version according to your system.
 
-5. Extract the downloaded STS. By default, browser will download this file into ~/Downloads folder. 
+5. Extract the downloaded STS. By default, browser will download this file into Downloads folder. 
 
 6. Start STS under the folder of extracted STS
 
