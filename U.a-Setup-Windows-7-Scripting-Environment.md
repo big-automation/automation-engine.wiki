@@ -2,7 +2,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 1. Follow this link [Install Java 7 on Windows](http://docs.oracle.com/javase/7/docs/webnotes/install/windows/jdk-installation-windows.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
 
-   **Note: Please install JRE in the jre subdirectory in the directory of JDK.**
+   **Note: Please install JRE in the jre subdirectory of JDK directory.**
 
 2. Set Java environment variable as follows:
   
