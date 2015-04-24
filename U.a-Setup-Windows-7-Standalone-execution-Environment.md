@@ -19,8 +19,6 @@ Before going through the following steps, please make sure that you know your Wi
 5.Extract the downloaded ATE package. By default, browser will download this file into ~/Downloads folder. 
 
 6.run standalone execution Java package with test suite under the folder of extracted ATE in command line:
-  java -jar ate.jar filename
-
-  filename is the test suite file name(XML file)
+  java -jar ate.jar filename (test suite file name(XML file))
   
 7.After above steps, you can see the informantion of ATE standalone execution Java package, if the Firefox browser open and bigtester.com homepage appears, it a proof of success setup of ATE standalone execution Java package.
