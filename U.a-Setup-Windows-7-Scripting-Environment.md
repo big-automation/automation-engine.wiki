@@ -24,17 +24,19 @@ Before going through the following steps, please make sure that you know your Wi
 
 6. Start STS under the folder of extracted STS(for example: sts-bundle\sts-3.6.4.RELEASE) 
 
-7. Download the ateTemplate sample project from [ATE Template Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_IE.zip?raw=true)
-
-8. Extract the downloaded ateTemplate project.
-
-9. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root folder of the extracted ATE Template Sample Project->Finish'. (Don't know what's Maven? Forget about it for now.)
-
-10. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose your JAVA installation folder\jdk1.7.0_Update-Number\jre
-
-11. After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the Firefox browser open and bigtester.com homepage appears, it is a proof of success setup of user scripting environment. BEFORE going though this step, please take a look at the following NOTES:
+7. Download the Maven library
   1. On the first time execution, maven is trying to re-sync all the library from the Internet. It take long time to finish. To shorten this process, a pre-compiled and zipped maven ate library, .m2.zip, could be downloaded from this link [Download ate execution library](https://github.com/bigtester/ate-samples/blob/master/download/.m2.zip?raw=true)
   2. After downloaded the .m2.zip file, extract it under folder, On Windows 7 and Vista c:\Users\<username> and on XP it is c:\Documents and Settings\<username>\, Maven will automatically pick up those libraries from local disk instead of downloading them.
   3. This could shorten the Maven sync-up process to less than 10 minutes.
 
-12. Optional step to enable graphic interface to edit test case. Right click on project->Spring tools->Add spring project nature
+8. Download the ateTemplate sample project from [ATE Template Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_IE.zip?raw=true)
+
+9. Extract the downloaded ateTemplate project.
+
+10. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root folder of the extracted ATE Template Sample Project->Finish'. (Don't know what's Maven? Forget about it for now.)
+
+11. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose your JAVA installation folder\jdk1.7.0_Update-Number\jre
+
+12. After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the Firefox browser open and bigtester.com homepage appears, it is a proof of success setup of user scripting environment.
+
+**Note: Enable graphic interface to edit test case. Right click on project->Spring tools->Add spring project nature**
