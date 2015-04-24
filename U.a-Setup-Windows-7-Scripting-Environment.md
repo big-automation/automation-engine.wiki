@@ -29,7 +29,7 @@ Before going through the following steps, please make sure that you know your Wi
   2. After downloaded the .m2.zip file, extract it under folder, On Windows 7 and Vista c:\Users\<username> and on XP it is c:\Documents and Settings\<username>\, Maven will automatically pick up those libraries from local disk instead of downloading them.
   3. This could shorten the Maven sync-up process to less than 10 minutes.
 
-8. Download the ateTemplate sample project from [ATE Template Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_IE.zip?raw=true)
+8. Download the ateTemplate sample project from [ATE Template Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_firefox.zip?raw=true)
 
 9. Extract the downloaded ateTemplate project.
 
