@@ -23,7 +23,7 @@
 
    [ATE Template Safari Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Mac.zip?raw=true)
 
-   [ATE Template Chrome Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Chrome.zip?raw=true)
+   [ATE Template Chrome Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_chrome.zip?raw=true)
 
    [ATE Template Firefox Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Firefox.zip?raw=true)
 
