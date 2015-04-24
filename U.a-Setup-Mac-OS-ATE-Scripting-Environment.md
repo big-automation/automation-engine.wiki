@@ -6,7 +6,7 @@
 
 1. Restart safari browser. In Safari, click Preferences->Extensions and see if the extension has been correctly installed. 
 
-1. Follow this link [Install Java 7 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html). 
+1. Follow this link [Install Java 7 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html) to install Oracle [Java JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html). 
 
 4. Download STS 3.6.x RELEASE from [STS(Eclipse executable included)](http://spring.io/tools/sts/all),select the version according to your system.
 
