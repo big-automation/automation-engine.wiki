@@ -9,6 +9,10 @@ ATE is developed in Java language which supports multi platforms of scripting an
 
    Refer to [[U.a Setup Ubuntu 14.04 ATE Scripting Environment]]
 
+2. Mac OS 10.10 Yosemint scripting environment
+
+   Refer to [[U.a Setup Mac OS ATE Scripting Environment]]
+
 ### Setup Script Execution Environment
 ATE can be run in two execution environment, either Standalone Java execution env. or Maven execution env. which could be easily integrated with CI system, for example Jenkins. 
 
