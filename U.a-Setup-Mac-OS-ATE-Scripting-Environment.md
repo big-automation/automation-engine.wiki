@@ -2,6 +2,8 @@
 
 **Note: When you install JDK, the software also install JRE. Please install JRE in the jre subdirectory of JDK directory.**
 
+0. To test Safari on Mac, SafariDriver browser extension needs to be manually installed on Safari. Simply download and open the latest copy of [SafariDriver.safariextz version 2.45 currently supported by ATE](http://selenium-release.storage.googleapis.com/2.45/SafariDriver.safariextz) in Safari and click the "install" button. In Safari, click Preferences->Extensions and see if the extension has been correctly installed.
+
 1. Follow this link [Install Java 7 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html). 
 
 2. Set Java environment variable as follows:
