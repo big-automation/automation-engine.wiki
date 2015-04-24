@@ -1,6 +1,8 @@
 Before going through the following steps, please make sure that you know your Windows is 32bits or 64bits system, check the information in properties of my computer
 
-1. Follow this link [Install Java 7 on Windows](http://docs.oracle.com/javase/7/docs/webnotes/install/windows/jdk-installation-windows.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
+1. Note: If you have setup your ATE scripting environment on the same computer, you can skip the step 1 and step 2. 
+
+   Follow this link [Install Java 7 on Windows](http://docs.oracle.com/javase/7/docs/webnotes/install/windows/jdk-installation-windows.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
 
 2. Set Java environment variable as follows:
 
