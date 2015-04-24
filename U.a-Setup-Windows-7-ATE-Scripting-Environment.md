@@ -37,7 +37,7 @@ Before going through the following steps, please make sure that you know your Wi
 
    [ATE Template Chrome Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_chrome.zip?raw=true)
 
-9. Extract the downloaded ATE template project.
+9. Extract the downloaded ATE template sample project.
 
 10. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root folder of the extracted ATE Template Sample Project->Finish'. (Don't know what's Maven? Forget about it for now.)
 
