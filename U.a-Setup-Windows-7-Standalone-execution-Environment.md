@@ -1,8 +1,8 @@
 Before going through the following steps, please make sure that you know your Windows is 32bits or 64bits system, check the information in properties of my computer
 
-1.Follow this link [Install Java 7 on Windows](http://docs.oracle.com/javase/7/docs/webnotes/install/windows/jdk-installation-windows.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
+1. Follow this link [Install Java 7 on Windows](http://docs.oracle.com/javase/7/docs/webnotes/install/windows/jdk-installation-windows.html) to install Oracle Java JDK 7. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
 
-2.Set Java environment variable as follows:
+2. Set Java environment variable as follows:
 
   i. Click on the [computer], select [Properties], [Advanced environmental settings], in the bottom of the pop-up window [Advanced] tab, click [Environment variables].
   
@@ -12,13 +12,13 @@ Before going through the following steps, please make sure that you know your Wi
   
   iiii. Add another system variable CLASSPATH, the variable value [.;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar]
 
-3.Execute command 'java -version' and 'javac -version' to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
+3. Execute command 'java -version' and 'javac -version' to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
 
-4.Download [ATE standalone execution Java package](http://bigtester.com)
+4. Download [ATE standalone execution Java package](http://bigtester.com)
 
-5.Extract the downloaded ATE package. By default, browser will download this file into ~/Downloads folder. 
+5. Extract the downloaded ATE package. By default, browser will download this file into ~/Downloads folder. 
 
-6.run standalone execution Java package with test suite under the folder of extracted ATE in command line:
+6. run standalone execution Java package with test suite under the folder of extracted ATE in command line:
   java -jar ate.jar filename (test suite file name(XML file))
   
-7.After above steps, you can see the informantion of ATE standalone execution Java package, if the Firefox browser open and bigtester.com homepage appears, it a proof of success setup of ATE standalone execution Java package.
+7. After above steps, you can see the informantion of ATE standalone execution Java package, if the Firefox browser open and bigtester.com homepage appears, it a proof of success setup of ATE standalone execution Java package.
