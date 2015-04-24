@@ -22,6 +22,8 @@ Before going through the following steps, please make sure that you know your Wi
 
 5. Extract the downloaded ATE package. By default, browser will download this file into ~/Downloads folder. 
 
+6. Copy the downloaded standalone ate jar into the parent folder of your script folder. ate.jar now is the sibling of your xml script folder. And it is also the sibling folder of the 
+
 6. run standalone execution Java package with test suite under the folder of extracted ATE in command line:
   java -jar ate.jar filename (test suite file name(XML file))
   
