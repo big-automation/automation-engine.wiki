@@ -6,7 +6,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 2.1.Click on the [computer], select [Properties], [senior environmental settings], in the bottom of the pop-up window [Advanced] tab, click [Environment variables].
 
-2.2.In the window [Environment Variables], click [System variables], click on [New], set the variable name as  JAVA_HOME, variable value as Java installation path, for example D:\Program Files\Java\jdk1.7.0_76. Afert click OK, this will add the environment variable JAVA_HOME.
+2.2.In the window [Environment Variables], click [System variables], click on [New], set the variable name as  JAVA_HOME, variable value as Java installation path, for example D:\Program Files\Java\jdk1.7.0_76. After click OK, this will add the environment variable JAVA_HOME.
 
 2.3.Then find the system variables PATH, select it and click [Edit], and then move the cursor to the top of the variable value, add [%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin;] Click OK to save.
 
