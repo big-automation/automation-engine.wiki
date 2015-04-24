@@ -14,7 +14,11 @@ Before going through the following steps, please make sure that you know your Wi
 
 3. Execute command 'java -version' and 'javac -version' to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
 
-4. Download [ATE standalone execution Java package](http://bigtester.com)
+4. Download ATE standalone execution Java package, according to your system, you can choose 64bits or 32bits:
+
+   [ATE 64bits standalone execution Java package](https://github.com/bigtester/ate-samples/blob/master/download/ATE64BITS.zip?raw=true)
+
+   [ATE 32bits standalone execution Java package](https://github.com/bigtester/ate-samples/blob/master/download/ATE64BITS.zip?raw=true)
 
 5. Extract the downloaded ATE package. By default, browser will download this file into ~/Downloads folder. 
 
