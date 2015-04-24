@@ -18,7 +18,7 @@ Before going through the following steps, please make sure that you know your Wi
 
    [ATE 64bits standalone execution Java package](https://github.com/bigtester/ate-samples/blob/master/download/ate64.jar?raw=true)
 
-   [ATE 32bits standalone execution Java package](https://github.com/bigtester/ate-samples/blob/master/download/ate32.zip?raw=true)
+   [ATE 32bits standalone execution Java package](https://github.com/bigtester/ate-samples/blob/master/download/ate32.jar?raw=true)
 
 5. Extract the downloaded ATE package. By default, browser will download this file into ~/Downloads folder. 
 
