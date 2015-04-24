@@ -2,27 +2,17 @@
 
 **Note: When you install JDK, the software also install JRE. Please install JRE in the jre subdirectory of JDK directory.**
 
-0. To test Safari on Mac, SafariDriver browser extension needs to be manually installed on Safari. Simply download and open the latest copy of [SafariDriver.safariextz version 2.45 currently supported by ATE](http://selenium-release.storage.googleapis.com/2.45/SafariDriver.safariextz) in Safari and click the "install" button. In Safari, click Preferences->Extensions and see if the extension has been correctly installed.
+0. To test Safari on Mac, SafariDriver browser extension needs to be manually installed on Safari. Simply download and open the latest copy of [SafariDriver.safariextz version 2.45 currently supported by ATE](http://selenium-release.storage.googleapis.com/2.45/SafariDriver.safariextz) in Safari and click the "install" button. 
+
+1. Restart safari browser. In Safari, click Preferences->Extensions and see if the extension has been correctly installed. 
 
 1. Follow this link [Install Java 7 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html). 
-
-2. Set Java environment variable as follows:
-  
-  1. Click on the [computer], select [Properties], [Advanced environmental settings], in the bottom of the pop-up window [Advanced] tab, click [Environment variables].
-  
-  2. In the window [Environment Variables], click [System variables], click on [New], set the variable name as  JAVA_HOME, variable value as Java installation path, for example D:\Program Files\Java\jdk1.7.0_76. After click OK, this will add the environment variable JAVA_HOME.
-  
-  3. Then find the system variables PATH, select it and click [Edit], and then move the cursor to the top of the variable value, add [%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin;] Click OK to save.
-  
-  4. Add another system variable CLASSPATH, the variable value [.;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar]
-
-3. Execute command 'java -version' and 'javac -version' in command line window to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
 
 4. Download STS 3.6.x RELEASE from [Download STS release (Eclipse executable included)](http://spring.io/tools/sts/all),select the version according to your system.
 
 5. Extract the downloaded STS. By default, browser will download this file into Downloads folder. 
 
-6. Start STS under the folder of extracted STS(for example: sts-bundle\sts-3.6.4.RELEASE) 
+6. Start STS under the folder of extracted STS (should be in subfolder: sts-bundle\sts-3.6.4.RELEASE) 
 
 7. Download the Maven library
   1. On the first time execution, maven is trying to re-sync all the library from the Internet. It take long time to finish. To shorten this process, a pre-compiled and zipped maven ate library, .m2.zip, could be downloaded from this link [Download ate execution library](https://github.com/bigtester/ate-samples/blob/master/download/.m2.zip?raw=true)
