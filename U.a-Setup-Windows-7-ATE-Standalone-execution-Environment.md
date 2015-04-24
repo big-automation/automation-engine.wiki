@@ -36,4 +36,4 @@ Before going through the following steps, please make sure that you know your Wi
 
 7. After above steps, you can see the informantion of ATE standalone execution Java package, if the browser open and bigtester.com homepage appears, it a proof of success setup of ATE standalone execution Java package.
 
-   NOTE: depending on the browser you have set in script and available browser on your system, ate will start corresponding browser to run the test. 
+**Note: depending on the browser you have set in script and available browser on your system, ate will start corresponding browser to run the test.** 
