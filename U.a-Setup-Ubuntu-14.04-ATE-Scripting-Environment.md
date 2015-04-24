@@ -17,7 +17,7 @@ Before going through the following steps, please make sure that you know your Ub
  2. After downloaded the .m2.zip file, extract it under folder, On Windows 7 and Vista c:\Users\<username> and on XP it is c:\Documents and Settings\<username>\, Maven will automatically pick up those libraries from local disk instead of downloading them.
  3. This could shorten the Maven sync-up process to less than 10 minutes.
 
-7. Download the ATE template sample project 
+7. Download the ATE template sample project. NOTE: Depends on the browser that you want to test, the right version template should be downloaded.  
 
    [ATE Template Firefox Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Firefox.zip?raw=true)
 
