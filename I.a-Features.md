@@ -4,7 +4,7 @@
 2. Test suite management
   1. Test case dependency
 3. Test case management
-  1. Browser type supported: Firefox, Chrome on Windows, Mac and Linux. Safari on Mac. IE on Windows. 
+  1. Browser type supported: Firefox, Chrome on Windows, Mac and Linux. Safari on Mac. IE on Windows. Plus, HtmlUnit OS independent.
 4. Test reporting
   1. TestNG compatible xml report
 5. Test logging
