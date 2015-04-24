@@ -15,7 +15,7 @@
 6. Start STS under the folder of extracted STS (should be in subfolder: sts-bundle\sts-3.6.4.RELEASE) 
 
 7. Download the Maven library
-  1. On the first time execution, maven is trying to re-sync all the library from the Internet. It take long time to finish. To shorten this process, a pre-compiled and zipped maven ate library, .m2.zip, could be downloaded from this link [Download ate execution library](https://github.com/bigtester/ate-samples/blob/master/download/.m2.zip?raw=true)
+  1. On the first time execution, maven is trying to re-sync all the library from the Internet. It take long time to finish. To shorten this process, a pre-compiled and zipped maven ate library, .m2.zip, could be downloaded from this link [ATE execution library](https://github.com/bigtester/ate-samples/blob/master/download/.m2.zip?raw=true)
   2. After downloaded the .m2.zip file, extract it under folder, /Users/YOUR_MAC_USERNAME/, Maven will automatically pick up those libraries from local disk instead of downloading them.
   3. This could shorten the Maven sync-up process to less than 10 minutes.
 
