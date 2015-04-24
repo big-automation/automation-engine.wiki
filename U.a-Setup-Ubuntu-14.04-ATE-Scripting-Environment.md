@@ -15,13 +15,13 @@ Before going through the following steps, please make sure that you know your Ub
   2. After downloaded the .m2.zip file, extract it under folder, On Windows 7 and Vista c:\Users\<username> and on XP it is c:\Documents and Settings\<username>\, Maven will automatically pick up those libraries from local disk instead of downloading them.
   3. This could shorten the Maven sync-up process to less than 10 minutes.
 
-7. Download the ateTemplate sample project from [ateTemplate Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Firefox.zip?raw=true)
+7. Download the ateTemplate sample project from [ATE Template Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Firefox.zip?raw=true)
 
-8. Extract the downloaded ateTemplate project
+8. Extract the downloaded ATE Template project
 
-9. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->ROOT FOLDER OF THE EXTRACTED ateTemplate PROJECT->Finish'. Don't know what's Maven? Forget about it for now.
+9. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root folder of the extracted ATE Template PROJECT->Finish'. (Don't know what's Maven? Forget about it for now.)
 
-10. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose YOUR_JAVA_INSTALLATION_FOLDER\jdk1.7.0_UPDATE_NUMBER\jre
+10. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose your Java installation folder\jdk1.7.0_UPDATE_NUMBER\jre
 
 11. After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the Firefox browser open and bigtester.com homepage appears, it is a proof of success setup of user scripting environment. BEFORE going though this step, 
 
