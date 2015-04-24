@@ -23,11 +23,11 @@ ATE can be run in two execution environment, either Standalone Java execution en
 
   2. On Ubuntu 14.04
 
-     Refer to [[U.a Setup Ubuntu 14.04 ATE Standalone execution Environment]]
+     Refer to [[U.a Setup Ubuntu 14.04 ATE Standalone Execution Environment]]
 
   2. On Mac 10.10
 
-     Refer to [[U.a Setup Mac 10.10 ATE Standalone execution Environment]]
+     Refer to [[U.a Setup Mac 10.10 ATE Standalone Execution Environment]]
 
 2. Setup execution in Maven and Integrated with Jenkins.
   1. On Windows 7
