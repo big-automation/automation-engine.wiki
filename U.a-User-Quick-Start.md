@@ -1,9 +1,9 @@
 ATE is developed in Java language which supports multi platforms of scripting and execution. This page gives information about how to setup user environment on Windows or Linux (Ubuntu). For the other OS platforms, please follow the similar steps to construct. 
 
 ### Setup User Scripting Environment
-1. Windows 7 scripting environment
+1. Windows scripting environment
 
-   Refer to [[U.a Setup Windows 7 Scripting Environment]]
+   Refer to [[U.a Setup Windows ATE Scripting Environment]]
 
 2. Ubuntu 14.04 scripting environment
 
@@ -17,7 +17,7 @@ ATE is developed in Java language which supports multi platforms of scripting an
 ATE can be run in two execution environment, either Standalone Java execution env. or Maven execution env. which could be easily integrated with CI system, for example Jenkins. 
 
 1. Setup standalone execution environment
-  1. On Windows 7
+  1. On Windows
 
      Refer to [[U.a Setup Windows 7 Standalone execution Environment]]
 
@@ -26,15 +26,13 @@ ATE can be run in two execution environment, either Standalone Java execution en
      Refer to [[U.a Setup Ubuntu 14.04 Standalone execution Environment]]
 
 2. Setup execution in Maven and Integrated with Jenkins.
-  1. On Windows 7
+  1. On Windows
   2. On Ubuntu 14.04
 
 ### Script examples
 1. First simple example
 2. Repeat test steps example
 3. User input data example
-
-
 
 Note1: Under Windows, Jenkins job has to be started in command line in order to let the browsers run correctly in graphic mode.
 
