@@ -17,13 +17,13 @@ Before going through the following steps, please make sure that you know your Ub
  2. After downloaded the .m2.zip file, extract it under folder, On Windows 7 and Vista c:\Users\<username> and on XP it is c:\Documents and Settings\<username>\, Maven will automatically pick up those libraries from local disk instead of downloading them.
  3. This could shorten the Maven sync-up process to less than 10 minutes.
 
-7. Download the ateTemplate sample project 
+7. Download the ATE template sample project 
 
    [ATE Template Firefox Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Firefox.zip?raw=true)
 
    [ATE Template Chrome Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_chrome.zip?raw=true)
    
-8. Extract the downloaded ATE Template project
+8. Extract the downloaded ATE template sample project
 
 9. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root folder of the extracted ATE Template PROJECT->Finish'. (Don't know what's Maven? Forget about it for now.)
 
