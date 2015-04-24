@@ -14,9 +14,9 @@ Before going through the following steps, please make sure that you know your Ub
 
    [ATE 32bits standalone execution Java package](https://github.com/bigtester/ate-samples/blob/master/download/ate32.jar?raw=true)
 
-4. Extract the downloaded ATE package. By default, browser will download this file into ~/Downloads folder. 
+4. Extract the downloaded ATE standalone execution Java package. By default, browser will download this file into ~/Downloads folder. 
 
-6. Copy the downloaded standalone ate.jar into the parent folder of your script folder. ate.jar now is the sibling of your xml script folder. And it is also the sibling folder of 'browserdriver' folder under your project folder
+6. Copy the downloaded ATE standalone execution Java package ate.jar into the parent folder of your script folder. ate.jar now is the sibling of your xml script folder. And it is also the sibling folder of 'browserdriver' folder under your project folder
 
 6. Run the following command 
   
