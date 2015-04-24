@@ -1,8 +1,8 @@
 **Note: ATE runs only with Oracle JDK. Please don't use JRE for ATE.**
 
-1. Note: If you have setup your ATE scripting environment on the same computer, you can skip the step 1 and step 2. 
+**Note: If you have setup your ATE scripting environment on the same computer, you can skip the step 1 and step 2.**
 
-   Follow this link [Install Java 7 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html) to install Oracle [Java JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html). 
+1. Follow this link [Install Java 7 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html) to install Oracle [Java JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html). 
 
 2. Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please run this command 'sudo update-java-alternatives -s java-7-oracle' to choose the right version.
 
@@ -26,4 +26,4 @@
 
 7. After above steps, you can see the informantion of ATE standalone execution Java package, if the browser open and bigtester.com homepage appears, it a proof of success setup of ATE standalone execution Java package.
 
-   NOTE: depending on the browser you have set in script and available browser on your system, ate will start corresponding browser to run the test. 
+**NOTE: depending on the browser you have set in script and available browser on your system, ate will start corresponding browser to run the test.**
