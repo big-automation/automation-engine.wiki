@@ -19,7 +19,7 @@
   2. After downloaded the .m2.zip file, extract it under folder, /Users/YOUR_MAC_USERNAME/, Maven will automatically pick up those libraries from local disk instead of downloading them.
   3. This could shorten the Maven sync-up process to less than 10 minutes.
 
-8. Download the ateTemplate sample project 
+8. Download the Ate template sample project 
 
    [ATE Template Safari Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Mac.zip?raw=true)
 
@@ -27,7 +27,7 @@
 
    [ATE Template Firefox Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Firefox.zip?raw=true)
 
-9. Extract the downloaded ateTemplate project.
+9. Extract the downloaded ATE template project.
 
 10. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root folder of the extracted ATE Template Sample Project->Finish'. (Don't know what's Maven? Forget about it for now.)
 
