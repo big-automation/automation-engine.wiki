@@ -19,7 +19,7 @@ ATE can be run in two execution environment, either Standalone Java execution en
 1. Setup standalone execution environment
   1. On Windows 7 
 
-     Refer to [[U.a Setup Windows 7 ATE Standalone execution Environment]]
+     Refer to [[U.a Setup Windows 7 ATE Standalone Execution Environment]]
 
   2. On Ubuntu 14.04
 
