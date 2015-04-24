@@ -24,11 +24,11 @@ Before going through the following steps, please make sure that you know your Wi
 
 6. Start STS under the folder of extracted STS(for example: sts-bundle\sts-3.6.4.RELEASE) 
 
-7. Download the ateTemplate sample project from [ateTemplate Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_IE.zip?raw=true)
+7. Download the ateTemplate sample project from [ATE Template Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_IE.zip?raw=true)
 
-8. Extract the downloaded ateTemplate project
+8. Extract the downloaded ateTemplate project.
 
-9. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->ROOT FOLDER OF THE EXTRACTED ateTemplate PROJECT->Finish'. Don't know what's Maven? Forget about it for now.
+9. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root Folder of the extracted ATE Template Project->Finish'. (Don't know what's Maven? Forget about it for now.)
 
 10. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose YOUR_JAVA_INSTALLATION_FOLDER\jdk1.7.0_UPDATE_NUMBER\jre
 
