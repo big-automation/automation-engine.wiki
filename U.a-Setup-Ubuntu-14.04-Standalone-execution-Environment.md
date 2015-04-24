@@ -14,7 +14,16 @@ Before going through the following steps, please make sure that you know your Ub
 
 4. Extract the downloaded ATE package. By default, browser will download this file into ~/Downloads folder. 
 
-5. run standalone execution Java package with test suite under the folder of extracted ATE in command line:
-  java -jar ate.jar filename (test suite file name(XML file))
+6. Copy the downloaded standalone ate jar into the parent folder of your script folder. ate.jar now is the sibling of your xml script folder. And it is also the sibling folder of 'browserdriver' folder under your project folder
+
+6. Run the following command 
   
-6. After above steps, you can see the informantion of ATE standalone execution Java package, if the Firefox browser open and bigtester.com homepage appears, it a proof of success setup of ATE standalone execution Java package.
+  java -jar ate32.jar ATE_XML_SCRIPT_FOLDER/testproject.xml
+  
+  or
+
+  java -jar ate64.jar ATE_XML_SCRIPT_FOLDER/testproject.xml
+
+7. After above steps, you can see the informantion of ATE standalone execution Java package, if the  browser open and bigtester.com homepage appears, it a proof of success setup of ATE standalone execution Java package.
+
+   NOTE: depending on the browser you have set in script and available browser on your system, ate will start corresponding browser to run the test. 
