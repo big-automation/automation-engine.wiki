@@ -2,7 +2,7 @@ Before going through the following steps, please make sure that you know your Ub
 
 **Note: ATE runs only with Oracle JDK. Please don't use JRE for ATE.**
 
-**Note: If you have setup your ATE scripting environment on the same computer, you can skip the step 1 and step 2. **
+**Note: If you have setup your ATE scripting environment on the same computer, you can skip the step 1 and step 2.**
 
 1. Follow this link [Install Java 7 on Ubuntu 14.04](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html) to install Oracle Java JDK 7. 
 
