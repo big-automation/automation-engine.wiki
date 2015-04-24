@@ -31,9 +31,9 @@ Before going through the following steps, please make sure that you know your Wi
 
 8. Download the ateTemplate sample project 
 
-[ATE Template IE Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Ie.zip?raw=true)
+   [ATE Template IE Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_IE.zip?raw=true)
 
-[ATE Template Firefox Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Firefox.zip?raw=true)
+   [ATE Template Firefox Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_Firefox.zip?raw=true)
 
 9. Extract the downloaded ateTemplate project.
 
