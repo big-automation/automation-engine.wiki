@@ -35,10 +35,11 @@
   2. PageValidationException
   3. StepExecutionException
 11. Multiple browser support
-  1. Firefox
-  2. Chrome
-  3. IE
-  4. Opera 
+  1. Firefox (Windows, Mac and Linux)
+  2. Chrome (Windows, Mac and Linux)
+  3. IE (Windows, IE8,IE9,IE10,IE11)
+  4. Opera (Chromium-based versions starting from version 26)
+  5. HtmlUnit 
 12. Test Configuration and tear down (Alpha2)
 13. Mobile app support (Alpha2)
 
