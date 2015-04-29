@@ -34,7 +34,12 @@
   1. TestDataException
   2. PageValidationException
   3. StepExecutionException
-11. Test Configuration and tear down (Alpha2)
-12. Mobile app support (Alpha2)
+11. Multiple browser support
+  1. Firefox
+  2. Chrome
+  3. IE
+  4. Opera 
+12. Test Configuration and tear down (Alpha2)
+13. Mobile app support (Alpha2)
 
 ***
