@@ -13,7 +13,7 @@
   3. Logback compatible 
 6. Test step management
   1. Regular element step
-  2. Step set service (Alpha2)
+  2. Step set service
   3. Case type service
   4. Repeat step
   5. Optional step (Conditional Step)
