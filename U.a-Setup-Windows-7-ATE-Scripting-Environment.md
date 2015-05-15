@@ -29,7 +29,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 8. Extract the downloaded ATE template sample project.
 
-9. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root folder of the extracted ATE Template Sample Project->Finish'. (Don't know what's Maven? Forget about it for now.)
+9. In STS, click 'File->Import->Maven->Existing Maven Projects->Next->Browse->Root folder of the extracted ATE Template Sample Project->Finish'. (Don't know what's Maven? Forget about it for now.)
 
 10. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose your JAVA installation folder\jdk1.7.0_Update-Number\jre
 
