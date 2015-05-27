@@ -33,6 +33,12 @@ Before going through the following steps, please make sure that you know your Wi
 
 10. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose your JAVA installation folder\jdk1.7.0_Update-Number\jre
 
+11. For testing on IE browser, the following steps needed,
+    1. Open IE
+    2. Go to Tools -> Internet Options -> Security
+    3. Set all zones to the same protected mode, enabled or disabled should not matter.
+
+
 11. After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the browser open and bigtester.com homepage appears, it is a proof of success setup of user scripting environment.
 
 **Note: Enable graphic interface to edit test case. Right click on project->Spring tools->Add spring project nature**
