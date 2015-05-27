@@ -38,6 +38,11 @@ Before going through the following steps, please make sure that you know your Wi
 
   java -jar ate64.jar ATE_XML_SCRIPT_FOLDER/testproject.xml
 
+7. For testing on IE browser, the following steps needed,
+    1. Open IE
+    2. Go to Tools -> Internet Options -> Security
+    3. Set all zones to the same protected mode, enabled or disabled should not matter.
+
 7. After above steps, you can see the informantion of ATE standalone execution Java package, if the browser open and bigtester.com homepage appears, it a proof of success setup of ATE standalone execution Java package.
 
 **Note: depending on the browser you have set in script and available browser on your system, ate will start corresponding browser to run the test.** 
