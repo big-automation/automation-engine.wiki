@@ -17,6 +17,7 @@
   3. Case type service
   4. Repeat step
   5. Optional step (Conditional Step)
+  6. Java Coded Step
 7. Step execution
   1. Browser profile
   2. Multi windows handling
