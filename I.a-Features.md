@@ -41,6 +41,8 @@
   3. IE (Windows, IE8,IE9,IE10,IE11)
   4. Opera (Windows, Mac and Linux, Chromium-based versions starting from version 26)
   5. HtmlUnit 
+  6. alert dialog
+  7. cookies
 12. Test Configuration and tear down (Alpha2)
 13. Mobile app support (Alpha2)
 
