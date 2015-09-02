@@ -14,40 +14,40 @@
         2. Application level log
         3. Logback compatible 
 3. Test Execution
-  1. Test step management
-     a. Regular element step
-     b. Step set service
-     c. Case type service
-     d. Repeat step
-  2. Optional step (Conditional Step)
-  3. Java Coded Step
-  4. Step execution
-     a. Browser profile
-     b. Multi windows handling
-     c. Automatic multi frames handling
-     d. 9 element find methods and 2 window find methods. Open interface to extend test object find method
-     e. 7 element actions and 2 window actions. Open interface to extend test object action 
-  5. Result Comparison
-     a. Element existance validation
-     b. Page property validation
-  6. Multiple browser support
-     a. Firefox (Windows, Mac and Linux)
-     b. Chrome (Windows, Mac and Linux)
-     c. IE (Windows, IE8,IE9,IE10,IE11)
-     d. Opera (Windows, Mac and Linux, Chromium-based versions starting from version 26)
-     e. HtmlUnit 
-     f. alert dialog
-     g. cookies
-     h. PhatomJS (Beta1)
+    1. Test step management
+        1. Regular element step
+        2. Step set service
+        3. Case type service
+        4. Repeat step
+    2. Optional step (Conditional Step)
+    3. Java Coded Step
+    4. Step execution
+        1. Browser profile
+        2. Multi windows handling
+        3. Automatic multi frames handling
+        4. 9 element find methods and 2 window find methods. Open interface to extend test object find method
+        5. 7 element actions and 2 window actions. Open interface to extend test object action 
+    5. Result Comparison
+        1. Element existance validation
+        2. Page property validation
+    6. Multiple browser support
+        1. Firefox (Windows, Mac and Linux)
+        2. Chrome (Windows, Mac and Linux)
+        3. IE (Windows, IE8,IE9,IE10,IE11)
+        4. Opera (Windows, Mac and Linux, Chromium-based versions starting from version 26)
+        5. HtmlUnit 
+        6. alert dialog
+        7. cookies
+        8. PhatomJS (Beta1)
 
 4. Test data management
-  1. Expected result
-  2. User input data
-  3. On-the-fly data, for example, repeatStep iteration index
+    1. Expected result
+    2. User input data
+    3. On-the-fly data, for example, repeatStep iteration index
 5. ATE Exceptions
-  1. TestDataException
-  2. PageValidationException
-  3. StepExecutionException
+    1. TestDataException
+    2. PageValidationException
+    3. StepExecutionException
 6. Test Configuration and tear down (Alpha2)
 7. Mobile app support (Alpha2)
 
