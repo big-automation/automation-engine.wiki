@@ -1,18 +1,18 @@
 ## ATE major feature list (Beta1)
 1. Test Management
     1. Test project management
-        a. Thinking time
+        1. Thinking time
     2. Test suite management
-        b. Test case dependency
+        1. Test case dependency
     3. Test case management
-        c. Browser type supported: Firefox, Chrome on Windows, Mac and Linux. Safari on Mac. IE on Windows. Plus, HtmlUnit OS independent. Opera is supposed to work, but not fully tested yet.
+        1. Browser type supported: Firefox, Chrome on Windows, Mac and Linux. Safari on Mac. IE on Windows. Plus, HtmlUnit OS independent. Opera is supposed to work, but not fully tested yet.
 2. Report/Log
     1. Test reporting
-        a. TestNG compatible xml report
+        1. TestNG compatible xml report
     2. Test logging
-        a. System level log
-        b. Application level log
-        c. Logback compatible 
+        1. System level log
+        2. Application level log
+        3. Logback compatible 
 3. Test Execution
   1. Test step management
      a. Regular element step
