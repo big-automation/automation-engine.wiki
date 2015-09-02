@@ -14,13 +14,14 @@
         2. Application level log
         3. Logback compatible 
 3. Test Execution
+    0. Page Objects
     1. Test step management
         1. Regular element step
         2. Step set service
         3. Case type service
         4. Repeat step
-    2. Optional step (Conditional Step)
-    3. Java Coded Step
+        5. Optional step (Conditional Step)
+        6. Java Coded Step
     4. Step execution
         1. Browser profile
         2. Multi windows handling
