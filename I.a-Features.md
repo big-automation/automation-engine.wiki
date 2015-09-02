@@ -39,7 +39,7 @@
         5. HtmlUnit 
         6. alert dialog
         7. cookies
-        8. PhatomJS (Beta1)
+        8. PhatomJS (Beta2)
 
 4. Test data management
     1. Expected result
