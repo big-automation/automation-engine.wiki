@@ -49,7 +49,7 @@
     1. TestDataException
     2. PageValidationException
     3. StepExecutionException
-6. Test Configuration and tear down (Alpha2)
-7. Mobile app support (Alpha2)
+6. Test Configuration and tear down (Beta2)
+7. Mobile app support (Beta2)
 
 ***
