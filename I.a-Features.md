@@ -51,6 +51,6 @@
     3. StepExecutionException
 6. Test Configuration and tear down (Beta2)
 7. Mobile app support (Beta2)
-8. CICD integration
-
+8. CICD integration (Beta2)
+9. Cucumber Integration (Beta3)
 ***
