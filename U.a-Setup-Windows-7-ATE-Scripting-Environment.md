@@ -32,7 +32,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 * Execute command 'mav -version' to check if the system has set maven to the newly installed maven, if not, please check the system path variables to choose the right path.  
 
-7. Download the ATE template sample project. NOTE: Depends on the browser that you want to test, the right version template should be downloaded.  
+7. Now the enviroment has set up, you can import the ATE project from Github or Download the ATE template sample project. NOTE: Depends on the browser that you want to test, the right version template should be downloaded.  
 
    [ATE Template IE Sample Project](https://github.com/bigtester/ate-samples/blob/master/download/ateTemplate_IE.zip?raw=true)
 
