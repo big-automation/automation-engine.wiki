@@ -10,3 +10,6 @@ Here is shared documents, https://github.com/bigtester/automation-test-engine/wi
 Here is the issue list that we will used to share any problems we find during the work.
 https://github.com/bigtester/automation-test-engine/issues
 
+Team KanPan
+https://trello.com/b/iTsI2N05/mobile-support
+
