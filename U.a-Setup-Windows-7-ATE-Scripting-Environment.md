@@ -30,7 +30,7 @@ Before going through the following steps, please make sure that you know your Wi
     
 * Then find the system variables PATH, select it and click [Edit], and then move the cursor to the top of the variable value, add [%M2_HOME%\bin] Click OK to save.
 
-* Execute command 'maven -version' to check if the system has set maven to the newly installed maven, if not, please check the system path variables to choose the right path.  
+* Execute command 'mav -version' to check if the system has set maven to the newly installed maven, if not, please check the system path variables to choose the right path.  
 
 7. Download the ATE template sample project. NOTE: Depends on the browser that you want to test, the right version template should be downloaded.  
 
