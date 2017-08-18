@@ -10,11 +10,9 @@ Before going through the following steps, please make sure that you know your Wi
 
 * Click on the [computer], select [Properties], [Advanced environmental settings], in the bottom of the pop-up window [Advanced] tab, click [Environment variables].
     
-* In the window [Environment Variables], click [System variables], click on [New], set the variable name as  JAVA_HOME, variable value as Java installation path, for example D:\Program Files\Java\jdk1.7.0_76. After click OK, this will add the environment variable JAVA_HOME.
+* In the window [Environment Variables], click [System variables], click on [New], set the variable name as  JAVA_HOME, variable value as Java installation path, for example D:\Program Files\Java\jdk1.8.0_144. After click OK, this will add the environment variable JAVA_HOME.
     
 * Then find the system variables PATH, select it and click [Edit], and then move the cursor to the top of the variable value, add [%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin;] Click OK to save.
-    
-* Add another system variable CLASSPATH, the variable value [.;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar]
 
 * Execute command 'java -version' and 'javac -version' to check if the system has set default java to the newly installed Java 8, if not, please check the system path variables to choose the right path.
 
@@ -24,9 +22,15 @@ Before going through the following steps, please make sure that you know your Wi
 
 5. Start STS under the folder of extracted STS(for example: sts-bundle\sts-3.9.0.RELEASE) 
 
-6. Download the Maven library
-  1. Download Maven from (https://maven.apache.org/download.cgi)
-  2. After download, extract it under folder, please check the system path variables to set the right path of Maven.
+6. Download the Maven library from (https://maven.apache.org/download.cgi), After download, extract it under folder, please check the system path variables to set the right path of Maven.
+
+* Click on the [computer], select [Properties], [Advanced environmental settings], in the bottom of the pop-up window [Advanced] tab, click [Environment variables].
+    
+* In the window [Environment Variables], click [System variables], click on [New], set the variable name as M2_HOME, variable value as Java installation path, for example C:\Program Files\apache-maven-3.5.0. After click OK, this will add the environment variable M2_HOME.
+    
+* Then find the system variables PATH, select it and click [Edit], and then move the cursor to the top of the variable value, add [%M2_HOME%\bin] Click OK to save.
+
+* Execute command 'maven -version' to check if the system has set maven to the newly installed maven, if not, please check the system path variables to choose the right path.  
 
 7. Download the ATE template sample project. NOTE: Depends on the browser that you want to test, the right version template should be downloaded.  
 
