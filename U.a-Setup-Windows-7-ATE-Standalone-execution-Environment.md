@@ -6,7 +6,7 @@ Before going through the following steps, please make sure that you know your Wi
 
 **Note: If you have setup your ATE scripting environment on the same computer, you can skip the step 1, step 2 and step 3.**
 
-1. Follow this link [Install Java 8 on Windows](http://docs.oracle.com/javase/7/docs/webnotes/install/windows/jdk-installation-windows.html) to install Oracle Java JDK 8. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
+1. Follow this link [Install Java 8 on Windows](http://docs.oracle.com/javase/8/docs/technotes/guides/install/windows_jdk_install.html#CHDEBCCJ) to install Oracle Java JDK 8. (ATE runs only with Oracle JDK. Please don't use JRE for ATE.)
 
 2. Set Java environment variable as follows:
 
