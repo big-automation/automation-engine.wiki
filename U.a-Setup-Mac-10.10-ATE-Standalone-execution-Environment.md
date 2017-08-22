@@ -2,9 +2,9 @@
 
 **Note: If you have setup your ATE scripting environment on the same computer, you can skip the step 1 and step 2.**
 
-1. Follow this link [Install Java 7 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html) to install Oracle [Java JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html). 
+1. Follow this link [Install Java 8 on Mac](https://java.com/en/download/help/mac_install.xml) to install Oracle [Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
-2. Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please run this command 'sudo update-java-alternatives -s java-7-oracle' to choose the right version.
+2. Execute command 'java -version' to check if the system has set default java to the newly installed Java 8, if not, please run this command 'sudo update-java-alternatives -s java-8-oracle' to choose the right version.
 
 3. Download ATE standalone execution Java package, according to your system, you can choose 64bits or 32bits:
 
