@@ -6,13 +6,13 @@
 
 1. Restart safari browser. In Safari, click Preferences->Extensions and see if the extension has been correctly installed. 
 
-1. Follow this link [Install Java 7 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html) to install Oracle [Java JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html). 
+1. Follow this link [Install Java 8 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html) to install Oracle [Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
-4. Download STS 3.6.x RELEASE from [STS(Eclipse executable included)](http://spring.io/tools/sts/all), select the version according to your system.
+4. Download STS 3.9.x RELEASE from [STS(Eclipse executable included)](http://spring.io/tools/sts/all), select the version according to your system.
 
 5. Extract the downloaded STS. By default, browser will download this file into Downloads folder. 
 
-6. Start STS under the folder of extracted STS (should be in subfolder: sts-bundle\sts-3.6.4.RELEASE) 
+6. Start STS under the folder of extracted STS (should be in subfolder: sts-bundle\sts-3.9.0.RELEASE) 
 
 7. Download the Maven library
   1. On the first time execution, maven is trying to re-sync all the library from the Internet. It take long time to finish. To shorten this process, a pre-compiled and zipped maven ate library, .m2.zip, could be downloaded from this link [ATE Execution Library](https://github.com/bigtester/ate-samples/blob/master/download/.m2.zip?raw=true)
@@ -31,7 +31,7 @@
 
 10. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root folder of the extracted ATE Template Sample Project->Finish'. (Don't know what's Maven? Forget about it for now.)
 
-11. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose your Java installation folder\jdk1.7.0_Update-Number\jre
+11. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose your Java installation folder\jdk1.8.0_Update-Number\jre
 
 12. After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the browser open and bigtester.com homepage appears, it is a proof of success setup of user scripting environment.
 
