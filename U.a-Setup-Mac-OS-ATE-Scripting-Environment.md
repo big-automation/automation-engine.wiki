@@ -6,7 +6,7 @@
 
 1. Restart safari browser. In Safari, click Preferences->Extensions and see if the extension has been correctly installed. 
 
-1. Follow this link [Install Java 8 on Mac](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html) to install Oracle [Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
+1. Follow this link [Install Java 8 on Mac](https://java.com/en/download/help/mac_install.xml) to install Oracle [Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
 4. Download STS 3.9.x RELEASE from [STS(Eclipse executable included)](http://spring.io/tools/sts/all), select the version according to your system.
 
