@@ -18,7 +18,7 @@ Before going through the following steps, please make sure that you know your Wi
   
   iiii. Add another system variable CLASSPATH, the variable value [.;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar]
 
-3. Execute command 'java -version' and 'javac -version' to check if the system has set default java to the newly installed Java 7, if not, please check the system path variables to choose the right path.
+3. Execute command 'java -version' and 'javac -version' to check if the system has set default java to the newly installed Java 8, if not, please check the system path variables to choose the right path.
 
 4. Download ATE standalone execution Java package, according to your system, you can choose 64bits or 32bits:
 
