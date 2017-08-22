@@ -4,7 +4,7 @@ Before going through the following steps, please make sure that you know your Ub
 
 **Note: If you have setup your ATE scripting environment on the same computer, you can skip the step 1 and step 2.**
 
-1. Follow this link [Install Java 8 on Ubuntu 14.04](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html) to install Oracle Java JDK 8. 
+1. Follow this link [Install Java 8 on Ubuntu 14.04](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) to install Oracle Java JDK 8. 
 
 2. Execute command 'java -version' to check if the system has set default java to the newly installed Java 8, if not, please run this command 'sudo update-java-alternatives -s java-8-oracle' to choose the right version.
 
