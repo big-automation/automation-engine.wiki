@@ -2,9 +2,9 @@ Before going through the following steps, please make sure that you know your Ub
 
 **Note: ATE runs only with Oracle JDK. Please don't use JRE for ATE.**
 
-1. Follow this link [Install Java 7 on Ubuntu 14.04](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html) to install Oracle Java JDK 7. 
+1. Follow this link [Install Java 8 on Ubuntu 14.04](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) to install Oracle Java JDK 8. 
 
-2. Execute command 'java -version' to check if the system has set default java to the newly installed Java 7, if not, please run this command 'sudo update-java-alternatives -s java-7-oracle' to choose the right version.
+2. Execute command 'java -version' to check if the system has set default java to the newly installed Java 8, if not, please run this command 'sudo update-java-alternatives -s java-8-oracle' to choose the right version.
 
 3. Download STS 3.9.x RELEASE from [STS(Eclipse executable included)](http://spring.io/tools/sts/all),select the version according to your system.
 
@@ -27,7 +27,7 @@ Before going through the following steps, please make sure that you know your Ub
 
 9. In STS, click 'File->Import->Maven->Existing Maven Projects->Browse->Root folder of the extracted ATE Template PROJECT->Finish'. (Don't know what's Maven? Forget about it for now.)
 
-10. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose your Java installation folder\jdk1.7.0_UPDATE_NUMBER\jre
+10. In STS, click 'Window->Preferences->Java->Installed JREs', click on first available Installed JREs->Edit button->Directory->Choose your Java installation folder\jdk1.8.0_UPDATE_NUMBER\jre
 
 11. After above steps, you got the first executable project in STS. Open the project, find the file pom.xml. Right click on pom.xml->Run As->Maven install. after a while, if the browser open and bigtester.com homepage appears, it is a proof of success setup of user scripting environment.  
 
