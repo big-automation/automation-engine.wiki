@@ -8,7 +8,7 @@ Before going through the following steps, please make sure that you know your Ub
 
 3. Download STS 3.9.x RELEASE from [STS(Eclipse executable included)](http://spring.io/tools/sts/all),select the version according to your system.
 
-4. Extract the downloaded STS. By default, browser will download this file into ~/Downloads folder. Command to extract the downloaded file is 'tar -xvf spring-tool-suite-3.6.4.RELEASE-e4.4.2-linux-gtk-x86_64.tar.gz' for the downloaded file in this intruction.
+4. Extract the downloaded STS. By default, browser will download this file into ~/Downloads folder. Command to extract the downloaded file is 'tar -xvf spring-tool-suite-3.9.0.RELEASE-e4.7.0-linux-gtk-x86_64.tar' for the downloaded file in this intruction.
 
 5. Start STS by run command './STS' under the folder of extracted STS
 
