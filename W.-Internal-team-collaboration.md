@@ -17,3 +17,6 @@ https://trello.com/b/iTsI2N05/mobile-support
 Time tracking
 http://Toggl.com 
 
+Hangout meeting
+https://meet.google.com/wey-fxfr-usf
+
