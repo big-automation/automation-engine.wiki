@@ -14,7 +14,8 @@
         2. Application level log
         3. Logback compatible 
 3. Test Execution
-    0. Page Objects
+
+    1. Page Objects
     1. Test step management
         1. Regular element step
         2. Step set service
@@ -50,7 +51,7 @@
     2. PageValidationException
     3. StepExecutionException
 6. Test Configuration and tear down (Beta2)
-7. Mobile app support (Beta2)
-8. CICD integration (Beta2)
-9. Cucumber Integration (Beta3)
+7. Mobile app support (Ongoing)
+8. CICD integration (Ongoing)
+9. Cucumber Integration (Ongoing)
 ***
