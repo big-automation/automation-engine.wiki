@@ -55,7 +55,7 @@
     2. PageValidationException
     3. StepExecutionException
 6. Test Configuration (Ongoing)
-7. Mobile app support (Ongoing)
+7. Mobile app support (Alpha phase)
 8. CICD integration (Tested on Jenkins)
 9. Cucumber Integration
 10. Tear down
