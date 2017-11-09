@@ -1,18 +1,22 @@
 ## ATE major feature list (Beta1)
 1. Test Management
+
     1. Test project management
         1. Thinking time
     2. Test suite management
         1. Test case dependency
     3. Test case management
         1. Browser type supported: Firefox, Chrome on Windows, Mac and Linux. Safari on Mac. IE on Windows. Plus, HtmlUnit OS independent. Opera is supposed to work, but not fully tested yet.
+        2. Remote Drivers in Grid
+        3. SauceLabs could drivers
 2. Report/Log
+
     1. Test reporting
-        1. TestNG compatible xml report
+        1. Test project report with step level granularity in Jenkins
+        2. File based report with step level graularity
     2. Test logging
         1. System level log
-        2. Application level log
-        3. Logback compatible 
+        2. Application level log 
 3. Test Execution
 
     1. Page Objects
@@ -30,9 +34,9 @@
         4. 9 element find methods and 2 window find methods. Open interface to extend test object find method
         5. 7 element actions and 2 window actions. Open interface to extend test object action 
     5. Result Comparison
-        1. Element existance validation
+        1. Element existence validation
         2. Page property validation
-    6. Multiple browser support
+    6. Multiple browser support on project and test case levels
         1. Firefox (Windows, Mac and Linux)
         2. Chrome (Windows, Mac and Linux)
         3. IE (Windows, IE8,IE9,IE10,IE11)
@@ -40,7 +44,7 @@
         5. HtmlUnit 
         6. alert dialog
         7. cookies
-        8. PhatomJS (Beta2)
+        8. PhatomJS
 
 4. Test data management
     1. Expected result
@@ -50,8 +54,9 @@
     1. TestDataException
     2. PageValidationException
     3. StepExecutionException
-6. Test Configuration and tear down (Beta2)
+6. Test Configuration (Ongoing)
 7. Mobile app support (Ongoing)
-8. CICD integration (Ongoing)
-9. Cucumber Integration (Ongoing)
+8. CICD integration (Tested on Jenkins)
+9. Cucumber Integration
+10. Tear down
 ***
