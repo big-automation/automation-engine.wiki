@@ -1,6 +1,6 @@
 ## ATE major feature list (Beta1)
 1. Test Management
-
+    1. Priority and Severity
     1. Test project management
         1. Thinking time
     2. Test suite management
@@ -12,14 +12,14 @@
 2. Report/Log
 
     1. Test reporting
-        1. Test project report with step level granularity in Jenkins
-        2. File based report with step level graularity
+        1. Test project report with step level granularity 
+        2. File based report with step level granularity
     2. Test logging
         1. System level log
-        2. Application level log 
+        2. Application level log
+ 
 3. Test Execution
 
-    1. Page Objects
     1. Test step management
         1. Regular element step
         2. Step set service
@@ -49,7 +49,10 @@
 4. Test data management
     1. Expected result
     2. User input data
-    3. On-the-fly data, for example, repeatStep iteration index
+    3. On-the-fly data
+
+5. Integration with native application automation api, Robot, AutoIt, Sikuli
+
 5. ATE Exceptions
     1. TestDataException
     2. PageValidationException
