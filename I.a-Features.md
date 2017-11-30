@@ -8,7 +8,7 @@
     3. Test case management
         1. Browser type supported: Firefox, Chrome on Windows, Mac and Linux. Safari on Mac. IE on Windows. Plus, HtmlUnit OS independent. Opera is supposed to work, but not fully tested yet.
         2. Remote Drivers in Grid
-        3. SauceLabs could drivers
+        3. SauceLabs cloud drivers
 2. Report/Log
 
     1. Test reporting
